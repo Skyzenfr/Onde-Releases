@@ -1,0 +1,40 @@
+{
+  "name": "Onde · iOS",
+  "identifier": "fr.ximaxem.onde.source",
+  "subtitle": "Versions de test pour iPhone",
+  "iconURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde.png",
+  "tintColor": "#6746F5",
+  "sourceURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/source.json",
+  "apps": [
+    {
+      "name": "Onde",
+      "bundleIdentifier": "fr.ximaxem.onde",
+      "developerName": "Ximaxem",
+      "localizedDescription": "Gère tes comptes, tes opérations et ton budget depuis ton iPhone. Version de test à signer.",
+      "iconURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde.png",
+      "tintColor": "#6746F5",
+      "version": "2.1.1",
+      "versionDate": "2026-12-21T22:48:38.566Z",
+      "versionDescription": "Réglages mis à jour. Version de test hybride avec Scriptable, sans extension WidgetKit.",
+      "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.1.1.ipa",
+      "size": 577289,
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-21T22:48:38.566Z",
+          "localizedDescription": "Réglages mis à jour. Version de test hybride avec Scriptable, sans extension WidgetKit.",
+          "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.1.1.ipa",
+          "size": 577289,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
