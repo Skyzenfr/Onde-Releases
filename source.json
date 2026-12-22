@@ -14,18 +14,18 @@
       "iconURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde.png",
       "tintColor": "#6746F5",
       "version": "2.2.0",
-      "versionDate": "2026-12-22T09:12:14.968Z",
-      "versionDescription": "Navigation native Liquid Glass sur iOS 26, réglage des widgets conservé, actualisation automatique facultative et nouveau widget Onde · Auto sur iOS 17 ou plus.",
+      "versionDate": "2026-12-22T13:28:23.214Z",
+      "versionDescription": "Connexion, premiers pas, réglages et sélecteurs en SwiftUI. Retour dans Onde après confirmation de l’adresse e-mail. Suppression de la récupération de l’ancien budget.",
       "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.2.0.ipa",
-      "size": 847091,
+      "size": 1010922,
       "versions": [
         {
           "version": "2.2.0",
-          "buildVersion": "5",
-          "date": "2026-12-22T09:12:14.968Z",
-          "localizedDescription": "Navigation native Liquid Glass sur iOS 26, réglage des widgets conservé, actualisation automatique facultative et nouveau widget Onde · Auto sur iOS 17 ou plus.",
+          "buildVersion": "6",
+          "date": "2026-12-22T13:28:23.214Z",
+          "localizedDescription": "Connexion, premiers pas, réglages et sélecteurs en SwiftUI. Retour dans Onde après confirmation de l’adresse e-mail. Suppression de la récupération de l’ancien budget.",
           "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.2.0.ipa",
-          "size": 847091,
+          "size": 1010922,
           "minOSVersion": "16.0"
         }
       ],
