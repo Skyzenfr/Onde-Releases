@@ -14,18 +14,18 @@
       "iconURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde.png",
       "tintColor": "#6746F5",
       "version": "2.2.0",
-      "versionDate": "2026-12-22T13:28:23.214Z",
-      "versionDescription": "Connexion, premiers pas, réglages et sélecteurs en SwiftUI. Retour dans Onde après confirmation de l’adresse e-mail. Suppression de la récupération de l’ancien budget.",
+      "versionDate": "2026-12-22T14:16:17.283Z",
+      "versionDescription": "Association du widget depuis l’écran d’accueil sans code à coller. Compte et filtre mémorisés par profil, ouverture unifiée et transitions plus douces.",
       "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.2.0.ipa",
-      "size": 1010922,
+      "size": 1053521,
       "versions": [
         {
           "version": "2.2.0",
-          "buildVersion": "6",
-          "date": "2026-12-22T13:28:23.214Z",
-          "localizedDescription": "Connexion, premiers pas, réglages et sélecteurs en SwiftUI. Retour dans Onde après confirmation de l’adresse e-mail. Suppression de la récupération de l’ancien budget.",
+          "buildVersion": "7",
+          "date": "2026-12-22T14:16:17.283Z",
+          "localizedDescription": "Association du widget depuis l’écran d’accueil sans code à coller. Compte et filtre mémorisés par profil, ouverture unifiée et transitions plus douces.",
           "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.2.0.ipa",
-          "size": 1010922,
+          "size": 1053521,
           "minOSVersion": "16.0"
         }
       ],
