@@ -14,18 +14,18 @@
       "iconURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde.png",
       "tintColor": "#6746F5",
       "version": "2.2.0",
-      "versionDate": "2026-12-22T08:54:28.213Z",
-      "versionDescription": "Photo de profil, six avatars, réglages mobiles et widgets natifs WidgetKit. Signe l’application et son extension avec le même groupe partagé.",
+      "versionDate": "2026-12-22T09:12:14.968Z",
+      "versionDescription": "Navigation native Liquid Glass sur iOS 26, réglage des widgets conservé, actualisation automatique facultative et nouveau widget Onde · Auto sur iOS 17 ou plus.",
       "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.2.0.ipa",
-      "size": 789163,
+      "size": 847091,
       "versions": [
         {
           "version": "2.2.0",
-          "buildVersion": "4",
-          "date": "2026-12-22T08:54:28.213Z",
-          "localizedDescription": "Photo de profil, six avatars, réglages mobiles et widgets natifs WidgetKit. Signe l’application et son extension avec le même groupe partagé.",
+          "buildVersion": "5",
+          "date": "2026-12-22T09:12:14.968Z",
+          "localizedDescription": "Navigation native Liquid Glass sur iOS 26, réglage des widgets conservé, actualisation automatique facultative et nouveau widget Onde · Auto sur iOS 17 ou plus.",
           "downloadURL": "https://raw.githubusercontent.com/Skyzenfr/Onde-Releases/main/Onde-2.2.0.ipa",
-          "size": 789163,
+          "size": 847091,
           "minOSVersion": "16.0"
         }
       ],
